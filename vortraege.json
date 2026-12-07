@@ -1,0 +1,83 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "John Stuart Mill - one minor mistake",
+  "video_id": "rxHu9SGYXqM",
+  "dauer_s": 980,
+  "datei": "vortraege/001-john-stuart-mill-one-minor-mistake.md",
+  "rohdaten": "rohdaten/001-john-stuart-mill-one-minor-mistake.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "The Compositionality of Language explained",
+  "video_id": "ZWP6Sv2_8c8",
+  "dauer_s": 163,
+  "datei": "vortraege/002-the-compositionality-of-language-explained.md",
+  "rohdaten": "rohdaten/002-the-compositionality-of-language-explained.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "Gottlob Frege - On Sense and Reference",
+  "video_id": "sDlFaOn71n8",
+  "dauer_s": 2046,
+  "datei": "vortraege/003-gottlob-frege-on-sense-and-reference.md",
+  "rohdaten": "rohdaten/003-gottlob-frege-on-sense-and-reference.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "＂Proper Names＂ by John Searle",
+  "video_id": "YERizKusm18",
+  "dauer_s": 1796,
+  "datei": "vortraege/004-proper-names-by-john-searle.md",
+  "rohdaten": "rohdaten/004-proper-names-by-john-searle.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "What are Possible Worlds？",
+  "video_id": "ry84r_gw8HA",
+  "dauer_s": 524,
+  "datei": "vortraege/005-what-are-possible-worlds.md",
+  "rohdaten": "rohdaten/005-what-are-possible-worlds.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "Naming and Necessity by Saul Kripke - Part 1",
+  "video_id": "MncEzRAw3tU",
+  "dauer_s": 1354,
+  "datei": "vortraege/006-naming-and-necessity-by-saul-kripke-part-1.md",
+  "rohdaten": "rohdaten/006-naming-and-necessity-by-saul-kripke-part-1.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "Saul Kripke's Causal Theory of Names",
+  "video_id": "eSS8-i28oho",
+  "dauer_s": 281,
+  "datei": "vortraege/007-saul-kripke-s-causal-theory-of-names.md",
+  "rohdaten": "rohdaten/007-saul-kripke-s-causal-theory-of-names.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "The one true philosophical theory of names",
+  "video_id": "ya1PrgkOO98",
+  "dauer_s": 1505,
+  "datei": "vortraege/008-the-one-true-philosophical-theory-of-names.md",
+  "rohdaten": "rohdaten/008-the-one-true-philosophical-theory-of-names.json",
+  "sammeldatei": "lesen/001-009.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "Bertrand Russell - Theory of Descriptions",
+  "video_id": "3lNHwUhnGBo",
+  "dauer_s": 1257,
+  "datei": "vortraege/009-bertrand-russell-theory-of-descriptions.md",
+  "rohdaten": "rohdaten/009-bertrand-russell-theory-of-descriptions.json",
+  "sammeldatei": "lesen/001-009.md"
+ }
+]
